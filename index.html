@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мир собак</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: url("https://images.unsplash.com/photo-1558788353-f76d92427f16") center/cover no-repeat;
+            height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            background: rgba(0, 0, 0, 0.55);
+            padding: 20px 30px;
+            border-radius: 12px;
+        }
+
+        nav {
+            background: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc00;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card div {
+            padding: 15px;
+        }
+
+        ul {
+            max-width: 600px;
+            margin: auto;
+            font-size: 18px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Мир собак 🐾</h1>
+</header>
+
+<nav>
+    <a href="#about">О собаках</a>
+    <a href="#breeds">Породы</a>
+    <a href="#care">Уход</a>
+</nav>
+
+<section id="about">
+    <h2>О собаках</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Собаки — одни из самых верных и умных животных.
+        Они живут рядом с человеком тысячи лет, помогая ему,
+        охраняя дом и даря настоящую дружбу.
+    </p>
+</section>
+
+<section id="breeds">
+    <h2>Популярные породы</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d">
+            <div>
+                <h3>Лабрадор</h3>
+                <p>Добрый, активный и идеально подходит для семьи.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1517849845537-4d257902454a">
+            <div>
+                <h3>Немецкая овчарка</h3>
+                <p>Умная, преданная и отлично подходит для службы.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22">
+            <div>
+                <h3>Хаски</h3>
+                <p>Энергичная и выносливая порода с яркой внешностью.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="care">
+    <h2>Уход за собакой</h2>
+    <ul>
+        <li>Ежедневные прогулки и активные игры</li>
+        <li>Сбалансированное и качественное питание</li>
+        <li>Регулярные прививки и осмотры у ветеринара</li>
+        <li>Уход за шерстью, ушами и когтями</li>
+        <li>Любовь, внимание и забота ❤️</li>
+    </ul>
+</section>
+
+<footer>
+    © 2025 Мир собак | Сделано Женькой 🐕
+</footer>
+
+</body>
+</html>
